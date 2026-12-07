@@ -1,6 +1,5 @@
 # Linux-System-Health-Check-Bash-
 
-
 1: 
 ```bash
 cd ~/linux-sysadmin-portfolio/bash-automation
